@@ -9,5 +9,39 @@
 <h1>Company Delete Alert<h1>
 <img width="1594" height="780" alt="image" src="https://github.com/user-attachments/assets/0bfbd7cf-a1c7-481a-89d9-70695274fec0" /><br>
 <h1>Pagination<h1>
-<img width="1606" height="780" alt="image" src="https://github.com/user-attachments/assets/4ed69fa9-d5ad-4a39-9ad0-fc733a3ce419" />
+<img width="1606" height="780" alt="image" src="https://github.com/user-attachments/assets/4ed69fa9-d5ad-4a39-9ad0-fc733a3ce419" /><br>
 <h1>API Response<h1>
+<img width="596" height="653" alt="image" src="https://github.com/user-attachments/assets/9f558013-ffd2-440b-8da5-c218f48790d7" /><br>
+<h5>JSON Response<h5>
+{
+    "id": 1,
+    "name": "Zoala Malaysia",
+    "email": "hello@zoala.co",
+    "logo": "logos/lf45tRV1yphdYZ4lAYKn2K84t6zHGryXF2JEYTjf.png",
+    "website": "https://www.zoala.co",
+    "employee_count": 2,
+    "employees": [
+        {
+            "id": 1,
+            "first_name": "Amir",
+            "last_name": "Syafiq",
+            "email": "amir@zoala.co",
+            "phone": "60133004675",
+            "company_id": 1,
+            "deleted_at": null,
+            "created_at": "2025-12-06T15:13:20.000000Z",
+            "updated_at": "2025-12-06T15:13:20.000000Z"
+        },
+        {
+            "id": 2,
+            "first_name": "Chin Jee",
+            "last_name": "Lee",
+            "email": "cj@zoala.co",
+            "phone": "60133005566",
+            "company_id": 1,
+            "deleted_at": null,
+            "created_at": "2025-12-06T15:14:11.000000Z",
+            "updated_at": "2025-12-06T15:24:39.000000Z"
+        }
+    ]
+}
