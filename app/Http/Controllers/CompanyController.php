@@ -133,10 +133,17 @@ class CompanyController extends Controller
             $company_id = $request->company_id;
         }
 
-        $company = Company::select('id', 'name', 'address', 'email', 'logo', 'website')->with('employees')->findOrFail($company_id);
-        $company->employee_count = $company->employees->count();
+        $company = Company::select('id', 'name', 'email', 'logo', 'website')->with('employees')->findOrFail($company_id);
 
-        // add fail request
+        if (!$company){
+            return response()->json([
+                'success' => false,
+                'message' => 'Company not found',
+                'data' => null
+            ], 404, [], JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+        }
+
+        $company->employee_count = $company->employees->count();
 
         return response()->json($company, 200, [], JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT | ENT_NOQUOTES);
     }
